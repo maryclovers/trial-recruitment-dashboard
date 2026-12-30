@@ -33,4 +33,4 @@ python -m pytest
 
 `forecast.py` has the maths and `app.py` is the page. `get_register.py` downloads the register again, so those numbers will move.
 
-Built by Clovers Akitoye with AI-assisted development. Register data from [ClinicalTrials.gov](https://clinicaltrials.gov), downloaded 30 December 2026.
+Built by Clovers Akitoye. Register data from [ClinicalTrials.gov](https://clinicaltrials.gov), downloaded 30 December 2026.
