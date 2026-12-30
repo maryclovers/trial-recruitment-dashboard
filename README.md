@@ -1,4 +1,6 @@
-# Is this trial going to finish on time?
+# Trial Recruitment Forecast
+
+**Is this trial going to finish on time?**
 
 Say a trial needs 300 patients by the end of June and 14 hospitals are recruiting. Some are flying and some have found 2 people in 10 months. Everybody in the meeting wants to know the same thing, are we going to make it, and if we are not, what do we do about it. So I built a dashboard that answers that.
 
